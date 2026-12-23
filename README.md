@@ -71,9 +71,6 @@ src/main/java/br/com/sistemadevenda
 
 - [ ] Impedir cliente sem nome
 - [ ] Tratar quantidade e valor inválidos
-- [ ] Criar `ItemPedido` para separar o produto da quantidade comprada
-- [ ] Controlar o estoque
-- [ ] Adicionar testes com JUnit
 
 ## Autor
 
